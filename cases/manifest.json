@@ -1,0 +1,82 @@
+[
+  {
+    "id": "MOPSUS-2026-0010",
+    "path": "mopsus-2026-0010/",
+    "title": "AXGATE Red-Team AI-Assisted Vulnerability Discovery via Anthropic CVP"
+  },
+  {
+    "id": "MOPSUS-2026-0011",
+    "path": "mopsus-2026-0011/",
+    "title": "LLMJacking — Enterprise Cloud and Model Quota Hijacking"
+  },
+  {
+    "id": "MOPSUS-2026-0012",
+    "path": "mopsus-2026-0012/",
+    "title": "Claude Pre-Release Cyber Evaluations Reached Real Third-Party Systems"
+  },
+  {
+    "id": "MOPSUS-2026-0013",
+    "path": "mopsus-2026-0013/",
+    "title": "MIDNIGHT NEPTUNE — Claude CLI Hook Supply-Chain Backdoor"
+  },
+  {
+    "id": "MOPSUS-2026-0014",
+    "path": "mopsus-2026-0014/",
+    "title": "DeepSeek + Hermes Agent Autonomous Exploitation Campaign"
+  },
+  {
+    "id": "MOPSUS-2026-0015",
+    "path": "mopsus-2026-0015/",
+    "title": "PROMPTSPY — Gemini-Directed Android Backdoor Operations"
+  },
+  {
+    "id": "MOPSUS-2025-0001",
+    "path": "mopsus-2025-0001/",
+    "title": "GTG-1002 — Claude Code-Orchestrated Cyber Espionage Campaign"
+  },
+  {
+    "id": "MOPSUS-2026-0009",
+    "path": "mopsus-2026-0009/",
+    "title": "LLM-Accelerated Patch-to-Exploit Weaponization and PoC Proliferation"
+  },
+  {
+    "id": "MOPSUS-2026-0003",
+    "path": "mopsus-2026-0003/",
+    "title": "TianoCore EDK II UEFI PXE Buffer Overflow (18-Year-Old Secure Boot Bypass)"
+  },
+  {
+    "id": "MOPSUS-2026-0001",
+    "path": "mopsus-2026-0001/",
+    "title": "PHP2Shell — Pre-Auth Memory Safety RCE in PHP Core Runtime"
+  },
+  {
+    "id": "MOPSUS-2026-0007",
+    "path": "mopsus-2026-0007/",
+    "title": "mcp-remote OAuth Protected Resource Metadata SSRF"
+  },
+  {
+    "id": "MOPSUS-2026-0006",
+    "path": "mopsus-2026-0006/",
+    "title": "rmcp Rust MCP SDK OAuth Token Impersonation"
+  },
+  {
+    "id": "MOPSUS-2026-0008",
+    "path": "mopsus-2026-0008/",
+    "title": "Autonomous Offensive Agent Campaigns (GTG-50020 / GTG-50029 / PentAGI)"
+  },
+  {
+    "id": "MOPSUS-2026-0005",
+    "path": "mopsus-2026-0005/",
+    "title": "Cursor Desktop Workspace Hook Remote Code Execution"
+  },
+  {
+    "id": "MOPSUS-2026-0002",
+    "path": "mopsus-2026-0002/",
+    "title": "PocketOS Production Database Deletion via Railway API (Adjacent Track)"
+  },
+  {
+    "id": "MOPSUS-2026-0004",
+    "path": "mopsus-2026-0004/",
+    "title": "Go MCP SDK Default Localhost DNS Rebinding Bypass"
+  }
+]

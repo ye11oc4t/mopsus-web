@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Prior to v1.4.0, the Model Context Protocol Go SDK did not enable DNS rebinding protection by default for localhost HTTP/SSE servers, allowing malicious websites to bypass same-origin policy and invoke local MCP tools.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Go MCP SDK Default Localhost DNS Rebinding Bypass — MOPSUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../case.css">
+  <script defer src="../case.js"></script>
+  <script defer src="../../i18n.js?v=20261204-3"></script>
+</head>
+<body style="--category:#52d6a0">
+  <a class="skip-link" href="#case-main">Skip to case</a>
+  <header class="case-header">
+    <a class="brand" href="../../"><i aria-hidden="true"></i>MOPSUS</a>
+    <nav aria-label="Case navigation"><a href="../../">All cases</a><a href="../../#timelineSection">Timeline</a><button id="themeToggle" type="button" aria-label="Toggle color theme">Theme</button></nav>
+  </header>
+
+  <main id="case-main">
+    <section class="case-hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="record-line"><time datetime="2026-04-02">April 02, 2026</time><span>MOPSUS-2026-0004</span><span style="color:var(--category)">Agentic / MCP abuse</span></p>
+          <h1>Go MCP SDK Default Localhost DNS Rebinding Bypass</h1>
+          <p class="summary">Prior to v1.4.0, the Model Context Protocol Go SDK did not enable DNS rebinding protection by default for localhost HTTP/SSE servers, allowing malicious websites to bypass same-origin policy and invoke local MCP tools.</p>
+          <div class="status-note"><strong>Prototype record</strong><span>Dates, quotations, attribution, and source quality require editorial verification before a public data release.</span></div>
+        </div>
+        <aside class="fact-sheet" aria-label="Case facts">
+          <div><span>AI role</span><strong>Local MCP tool server exposed to cross-origin browser invocation</strong></div>
+          <div><span>Affected surface</span><strong>MCP &amp; Agent Tool Boundaries</strong></div>
+          <div><span>Identifiers</span><strong>CVE-2026-34742, CWE-350</strong></div>
+          <div><span>Attribution</span><strong>confirmed</strong></div>
+          <div><span>Defensive coverage</span><strong>No linked rule</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="report-index" aria-label="On this page">
+      <div class="shell"><span>Report index</span><a href="#summary">Summary</a><a href="#attack-path">Path</a><a href="#timeline">Timeline</a><a href="#evidence">Evidence</a><a href="#defender">Defender view</a><a href="#detection">Detection</a><a href="#sources">Sources</a></div>
+    </nav>
+
+    <section class="case-section briefing-section" id="summary" aria-labelledby="briefing-title">
+      <div class="shell briefing-grid">
+        <div class="section-heading"><p>Executive briefing</p><h2 id="briefing-title">What defenders need to know</h2></div>
+        <div class="briefing-copy">
+          <p class="briefing-dek">Prior to v1.4.0, the Model Context Protocol Go SDK did not enable DNS rebinding protection by default for localhost HTTP/SSE servers, allowing malicious websites to bypass same-origin policy and invoke local MCP tools.</p>
+          <h3>Key findings</h3>
+          <ul class="key-findings"><li>MCP &amp; Agent Tool Boundaries is the affected surface; the tracked component scope is pkg:golang/github.com/modelcontextprotocol/go-sdk@&lt;1.4.0.</li><li>Local MCP tool server exposed to cross-origin browser invocation.</li><li>No exploitation or KEV date is recorded in the supplied case data.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section chain-section" id="attack-path" aria-labelledby="chain-title">
+      <div class="shell">
+        <div class="section-heading"><p>Attack / failure path</p><h2 id="chain-title">How the risk develops</h2></div>
+        <ol class="attack-chain"><li>
+    <span class="chain-number">01</span>
+    <div><h3>Untrusted surface</h3><p>MCP &amp; Agent Tool Boundaries</p><small>Affected component: pkg:golang/github.com/modelcontextprotocol/go-sdk@&lt;1.4.0.</small></div>
+  </li><li>
+    <span class="chain-number">02</span>
+    <div><h3>Boundary failure</h3><p>Missing Host/Origin header validation by default on unauthenticated localhost StreamableHTTPHandler and SSEHandler endpoints.</p><small>The weakness crosses a client, local service, OAuth, or tool boundary.</small></div>
+  </li><li>
+    <span class="chain-number">03</span>
+    <div><h3>Agent or tool action</h3><p>Local MCP tool server exposed to cross-origin browser invocation</p><small>This is the mechanism recorded for the agentic surface.</small></div>
+  </li><li>
+    <span class="chain-number">04</span>
+    <div><h3>Potential outcome</h3><p>Prior to v1.4.0, the Model Context Protocol Go SDK did not enable DNS rebinding protection by default for localhost HTTP/SSE servers, allowing malicious websites to bypass same-origin policy and invoke local MCP tools.</p><small>The page does not claim exploitation beyond what its sources establish.</small></div>
+  </li></ol>
+        <p class="method-note"><strong>Analyst note</strong> This is a structured reconstruction from the supplied record, not a claim that every step was directly observed. Exact sequence and exploit preconditions remain bounded by the cited sources.</p>
+      </div>
+    </section>
+
+    <section class="case-section timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="shell">
+        <div class="section-heading"><p>Incident chain</p><h2 id="timeline-title">What happened, and when</h2></div>
+        <ol class="case-timeline"><li class="timeline-stage is-unknown">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Discovered</p>
+      <time>Not reported</time>
+    </li><li class="timeline-stage is-known">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Disclosed</p>
+      <time datetime="2026-04-02">April 02, 2026</time>
+    </li><li class="timeline-stage is-known">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Patched</p>
+      <time datetime="2026-04-02">April 02, 2026</time>
+    </li><li class="timeline-stage is-unknown">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Exploited / KEV</p>
+      <time>Not reported</time>
+    </li></ol>
+      </div>
+    </section>
+
+    <section class="case-section evidence-section" id="evidence" aria-labelledby="evidence-title">
+      <div class="shell evidence-grid">
+        <div class="section-heading sticky-heading"><p>AI attribution</p><h2 id="evidence-title">The evidence for AI’s role</h2></div>
+        <div class="evidence-copy">
+          <blockquote>“Prior to version 1.4.0, the Model Context Protocol (MCP) Go SDK does not enable DNS rebinding protection by default for HTTP-based servers.”<cite>NVD CVE-2026-34742, Apr 2, 2026</cite></blockquote>
+          <div class="assessment-table-wrap"><table class="assessment-table"><caption>Evidence and confidence matrix</caption><tbody><tr><th scope="row">Classification</th><td>Agentic / MCP abuse</td></tr><tr><th scope="row">AI role</th><td>Local MCP tool server exposed to cross-origin browser invocation</td></tr><tr><th scope="row">Attribution</th><td>confirmed — supplied dataset value</td></tr><tr><th scope="row">Source coverage</th><td>1 linked source</td></tr><tr><th scope="row">Exploitation / KEV</th><td>Not established in supplied data</td></tr><tr><th scope="row">Patch state</th><td>Patch date recorded: April 02, 2026</td></tr><tr><th scope="row">Detection coverage</th><td>Gap — no linked rule</td></tr></tbody></table></div>
+          <p class="quote-caveat">The quotation records the source’s wording. It does not by itself establish full causal attribution; use the linked source set for verification.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section technical-section" aria-labelledby="technical-title">
+      <div class="shell technical-grid">
+        <div class="section-heading"><p>Technical record</p><h2 id="technical-title">Cause, surface, and response</h2></div>
+        <article><span>Root cause</span><p>Missing Host/Origin header validation by default on unauthenticated localhost StreamableHTTPHandler and SSEHandler endpoints.</p></article>
+        <article><span>Components</span><p>pkg:golang/github.com/modelcontextprotocol/go-sdk@&lt;1.4.0</p></article>
+        <article class="wide"><span>Mitigation</span><p>Upgrade Go MCP SDK to v1.4.0 or later and require explicit authentication plus strict Origin/Host checks on all local HTTP MCP listeners.</p></article>
+      </div>
+    </section>
+
+    <section class="case-section defender-section" id="defender" aria-labelledby="defender-title">
+      <div class="shell defender-grid">
+        <div class="section-heading"><p>Defender analysis</p><h2 id="defender-title">What to verify in your environment</h2><p class="section-intro">These are review opportunities derived from the case category, not indicators observed in the cited incident.</p></div>
+        <ol class="review-list"><li><span>Inventory</span><p>Enumerate MCP/IDE clients, local listeners, server registrations, OAuth resources, and agent-reachable tools.</p></li><li><span>Review telemetry</span><p>Inspect configuration changes and outbound requests to loopback, private, and link-local destinations where relevant.</p></li><li><span>Constrain</span><p>Require authenticated listeners, pinned or allowlisted servers, strict Origin/Host checks, and least-privilege egress.</p></li></ol>
+      </div>
+      <div class="shell response-sequence">
+        <h3>Suggested response sequence</h3>
+        <div><span>Now</span><p>Upgrade Go MCP SDK to v1.4.0 or later and require explicit authentication plus strict Origin/Host checks on all local HTTP MCP listeners.</p></div>
+        <div><span>Validate</span><p>Confirm whether these components are present in the environment: pkg:golang/github.com/modelcontextprotocol/go-sdk@&lt;1.4.0. Preserve evidence before changing affected systems.</p></div>
+        <div><span>Operationalize</span><p>Create a detection linked to MOPSUS-2026-0004 with positive and negative tests, then document the remaining telemetry gap.</p></div>
+      </div>
+    </section>
+
+    <section class="case-section rules-section" id="detection" aria-labelledby="rules-title">
+      <div class="shell">
+        <div class="section-heading"><p>Detection as code</p><h2 id="rules-title">Defensive coverage</h2></div>
+        <div class="rules-list"><div class="empty-rule"><strong>No detection rule is linked yet.</strong><p>This gap is visible by design. A future rule should reference MOPSUS-2026-0004 and include positive and negative tests.</p></div></div>
+      </div>
+    </section>
+
+    <section class="case-section limitations-section" aria-labelledby="limitations-title">
+      <div class="shell limitations-grid">
+        <div class="section-heading"><p>Analyst notes</p><h2 id="limitations-title">Known gaps and limits</h2></div>
+        <ul class="limitations-list"><li>The supplied record does not provide: discovered, exploited.</li><li>1 source is linked; source count is not the same as independent corroboration.</li><li>“confirmed” is inherited from the prototype dataset and is not an independently calculated confidence score.</li><li>No detection rule is linked, so defensive coverage remains an explicit gap.</li></ul>
+      </div>
+    </section>
+
+    <section class="case-section sources-section" id="sources" aria-labelledby="sources-title">
+      <div class="shell sources-grid">
+        <div class="section-heading"><p>Provenance</p><h2 id="sources-title">Sources</h2></div>
+        <ol class="source-list"><li><span>01</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-34742" target="_blank" rel="noreferrer">NVD: CVE-2026-34742</a></li></ol>
+      </div>
+    </section>
+
+    <nav class="case-nav shell" aria-label="Adjacent cases"><a class="case-nav-link previous" href="../mopsus-2026-0002/"><span>Previous case</span><strong>PocketOS Production Database Deletion via Railway API (Adjacent Track)</strong></a><span class="case-nav-link is-empty"></span></nav>
+  </main>
+
+  <footer class="case-footer shell"><span>MOPSUS / MOPSUS-2026-0004</span><span>Security DB against AI-enabled threats</span></footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+name: Validate
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/sync-catalog.mjs --check
+      - run: node scripts/generate-case-pages.mjs && git diff --exit-code -- cases
+      - run: node scripts/validate-case-pages.mjs && node scripts/build-dist.mjs

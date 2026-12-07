@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="GTIG analyzed PROMPTSPY, an Android backdoor whose GeminiAutomationAgent serializes the visible UI hierarchy, asks a model to choose coordinates and actions, and then performs clicks or swipes; the malware also captured biometric gestures and resisted uninstallation.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>PROMPTSPY — Gemini-Directed Android Backdoor Operations — MOPSUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../case.css">
+  <script defer src="../case.js"></script>
+  <script defer src="../../i18n.js?v=20261204-3"></script>
+</head>
+<body style="--category:#ff6b61">
+  <a class="skip-link" href="#case-main">Skip to case</a>
+  <header class="case-header">
+    <a class="brand" href="../../"><i aria-hidden="true"></i>MOPSUS</a>
+    <nav aria-label="Case navigation"><a href="../../">All cases</a><a href="../../#timelineSection">Timeline</a><button id="themeToggle" type="button" aria-label="Toggle color theme">Theme</button></nav>
+  </header>
+
+  <main id="case-main">
+    <section class="case-hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="record-line"><time datetime="2026-05-11">May 11, 2026</time><span>MOPSUS-2026-0015</span><span style="color:var(--category)">AI-enabled attack</span></p>
+          <h1>PROMPTSPY — Gemini-Directed Android Backdoor Operations</h1>
+          <p class="summary">GTIG analyzed PROMPTSPY, an Android backdoor whose GeminiAutomationAgent serializes the visible UI hierarchy, asks a model to choose coordinates and actions, and then performs clicks or swipes; the malware also captured biometric gestures and resisted uninstallation.</p>
+          <div class="status-note"><strong>Prototype record</strong><span>Dates, quotations, attribution, and source quality require editorial verification before a public data release.</span></div>
+        </div>
+        <aside class="fact-sheet" aria-label="Case facts">
+          <div><span>AI role</span><strong>Real-time interpretation and autonomous manipulation of the victim device interface</strong></div>
+          <div><span>Affected surface</span><strong>Android Accessibility and Mobile UI</strong></div>
+          <div><span>Identifiers</span><strong>Unmapped</strong></div>
+          <div><span>Attribution</span><strong>confirmed</strong></div>
+          <div><span>Defensive coverage</span><strong>No linked rule</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="report-index" aria-label="On this page">
+      <div class="shell"><span>Report index</span><a href="#summary">Summary</a><a href="#attack-path">Path</a><a href="#timeline">Timeline</a><a href="#evidence">Evidence</a><a href="#defender">Defender view</a><a href="#detection">Detection</a><a href="#sources">Sources</a></div>
+    </nav>
+
+    <section class="case-section briefing-section" id="summary" aria-labelledby="briefing-title">
+      <div class="shell briefing-grid">
+        <div class="section-heading"><p>Executive briefing</p><h2 id="briefing-title">What defenders need to know</h2></div>
+        <div class="briefing-copy">
+          <p class="briefing-dek">GTIG analyzed PROMPTSPY, an Android backdoor whose GeminiAutomationAgent serializes the visible UI hierarchy, asks a model to choose coordinates and actions, and then performs clicks or swipes; the malware also captured biometric gestures and resisted uninstallation.</p>
+          <h3>Key findings</h3>
+          <ul class="key-findings"><li>Android Accessibility and Mobile UI is the affected surface; the tracked component scope is PROMPTSPY, GeminiAutomationAgent, Gemini 2.5 Flash Lite, Android Accessibility API.</li><li>Real-time interpretation and autonomous manipulation of the victim device interface.</li><li>No exploitation or KEV date is recorded in the supplied case data.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section chain-section" id="attack-path" aria-labelledby="chain-title">
+      <div class="shell">
+        <div class="section-heading"><p>Attack / failure path</p><h2 id="chain-title">How the risk develops</h2></div>
+        <ol class="attack-chain"><li>
+    <span class="chain-number">01</span>
+    <div><h3>Targeting surface</h3><p>Android Accessibility and Mobile UI</p><small>Observed tooling: PROMPTSPY, GeminiAutomationAgent, Gemini 2.5 Flash Lite, Android Accessibility API.</small></div>
+  </li><li>
+    <span class="chain-number">02</span>
+    <div><h3>Automation layer</h3><p>Real-time interpretation and autonomous manipulation of the victim device interface</p><small>AI is recorded as operational scaffolding within the intrusion workflow.</small></div>
+  </li><li>
+    <span class="chain-number">03</span>
+    <div><h3>Scale mechanism</h3><p>Abuse of Android accessibility privileges, hardcoded model access, dynamic C2 configuration, and overlay-based interference gave the backdoor a programmable interface-control layer.</p><small>Automation can compress reconnaissance and execution time.</small></div>
+  </li><li>
+    <span class="chain-number">04</span>
+    <div><h3>Campaign outcome</h3><p>GTIG analyzed PROMPTSPY, an Android backdoor whose GeminiAutomationAgent serializes the visible UI hierarchy, asks a model to choose coordinates and actions, and then performs clicks or swipes; the malware also captured biometric gestures and resisted uninstallation.</p><small>Actor scope and individual actions remain bounded by the cited reporting.</small></div>
+  </li></ol>
+        <p class="method-note"><strong>Analyst note</strong> This is a structured reconstruction from the supplied record, not a claim that every step was directly observed. Exact sequence and exploit preconditions remain bounded by the cited sources.</p>
+      </div>
+    </section>
+
+    <section class="case-section timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="shell">
+        <div class="section-heading"><p>Incident chain</p><h2 id="timeline-title">What happened, and when</h2></div>
+        <ol class="case-timeline"><li class="timeline-stage is-unknown">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Discovered</p>
+      <time>Not reported</time>
+    </li><li class="timeline-stage is-known">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Disclosed</p>
+      <time datetime="2026-05-11">May 11, 2026</time>
+    </li><li class="timeline-stage is-unknown">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Patched</p>
+      <time>Not reported</time>
+    </li><li class="timeline-stage is-unknown">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Exploited / KEV</p>
+      <time>Not reported</time>
+    </li></ol>
+      </div>
+    </section>
+
+    <section class="case-section evidence-section" id="evidence" aria-labelledby="evidence-title">
+      <div class="shell evidence-grid">
+        <div class="section-heading sticky-heading"><p>AI attribution</p><h2 id="evidence-title">The evidence for AI’s role</h2></div>
+        <div class="evidence-copy">
+          <blockquote>“The backdoor sent the current accessibility hierarchy to a model and parsed structured responses into device gestures, allowing goals to change without rebuilding the payload.”<cite>Google Threat Intelligence Group, May 11, 2026</cite></blockquote>
+          <div class="assessment-table-wrap"><table class="assessment-table"><caption>Evidence and confidence matrix</caption><tbody><tr><th scope="row">Classification</th><td>AI-enabled attack</td></tr><tr><th scope="row">AI role</th><td>Real-time interpretation and autonomous manipulation of the victim device interface</td></tr><tr><th scope="row">Attribution</th><td>confirmed — supplied dataset value</td></tr><tr><th scope="row">Source coverage</th><td>1 linked source</td></tr><tr><th scope="row">Exploitation / KEV</th><td>Not established in supplied data</td></tr><tr><th scope="row">Patch state</th><td>Patch date not reported</td></tr><tr><th scope="row">Detection coverage</th><td>Gap — no linked rule</td></tr></tbody></table></div>
+          <p class="quote-caveat">The quotation records the source’s wording. It does not by itself establish full causal attribution; use the linked source set for verification.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section technical-section" aria-labelledby="technical-title">
+      <div class="shell technical-grid">
+        <div class="section-heading"><p>Technical record</p><h2 id="technical-title">Cause, surface, and response</h2></div>
+        <article><span>Root cause</span><p>Abuse of Android accessibility privileges, hardcoded model access, dynamic C2 configuration, and overlay-based interference gave the backdoor a programmable interface-control layer.</p></article>
+        <article><span>Components</span><p>PROMPTSPY, GeminiAutomationAgent, Gemini 2.5 Flash Lite, Android Accessibility API</p></article>
+        <article class="wide"><span>Mitigation</span><p>Use managed-app allowlists, investigate sideloaded apps requesting accessibility privileges, keep Play Protect enabled, and alert on invisible overlays, unusual accessibility automation, or dynamic model API traffic from mobile endpoints.</p></article>
+      </div>
+    </section>
+
+    <section class="case-section defender-section" id="defender" aria-labelledby="defender-title">
+      <div class="shell defender-grid">
+        <div class="section-heading"><p>Defender analysis</p><h2 id="defender-title">What to verify in your environment</h2><p class="section-intro">These are review opportunities derived from the case category, not indicators observed in the cited incident.</p></div>
+        <ol class="review-list"><li><span>Review telemetry</span><p>Look for unusually rapid API or CLI sequences, repeated tool execution, credential misuse, and anomalous egress.</p></li><li><span>Constrain</span><p>Use short-lived credentials, scoped service identities, rate controls, and approved LLM API channels.</p></li><li><span>Correlate</span><p>Join identity, network, endpoint, and cloud audit events before attributing machine-speed activity to AI.</p></li></ol>
+      </div>
+      <div class="shell response-sequence">
+        <h3>Suggested response sequence</h3>
+        <div><span>Now</span><p>Use managed-app allowlists, investigate sideloaded apps requesting accessibility privileges, keep Play Protect enabled, and alert on invisible overlays, unusual accessibility automation, or dynamic model API traffic from mobile endpoints.</p></div>
+        <div><span>Validate</span><p>Confirm whether these components are present in the environment: PROMPTSPY, GeminiAutomationAgent, Gemini 2.5 Flash Lite, Android Accessibility API. Preserve evidence before changing affected systems.</p></div>
+        <div><span>Operationalize</span><p>Create a detection linked to MOPSUS-2026-0015 with positive and negative tests, then document the remaining telemetry gap.</p></div>
+      </div>
+    </section>
+
+    <section class="case-section rules-section" id="detection" aria-labelledby="rules-title">
+      <div class="shell">
+        <div class="section-heading"><p>Detection as code</p><h2 id="rules-title">Defensive coverage</h2></div>
+        <div class="rules-list"><div class="empty-rule"><strong>No detection rule is linked yet.</strong><p>This gap is visible by design. A future rule should reference MOPSUS-2026-0015 and include positive and negative tests.</p></div></div>
+      </div>
+    </section>
+
+    <section class="case-section limitations-section" aria-labelledby="limitations-title">
+      <div class="shell limitations-grid">
+        <div class="section-heading"><p>Analyst notes</p><h2 id="limitations-title">Known gaps and limits</h2></div>
+        <ul class="limitations-list"><li>The supplied record does not provide: discovered, patched, exploited.</li><li>1 source is linked; source count is not the same as independent corroboration.</li><li>“confirmed” is inherited from the prototype dataset and is not an independently calculated confidence score.</li><li>No detection rule is linked, so defensive coverage remains an explicit gap.</li></ul>
+      </div>
+    </section>
+
+    <section class="case-section sources-section" id="sources" aria-labelledby="sources-title">
+      <div class="shell sources-grid">
+        <div class="section-heading"><p>Provenance</p><h2 id="sources-title">Sources</h2></div>
+        <ol class="source-list"><li><span>01</span><a href="https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access" target="_blank" rel="noreferrer">GTIG: Adversaries Leverage AI for Vulnerability Exploitation and Initial Access</a></li></ol>
+      </div>
+    </section>
+
+    <nav class="case-nav shell" aria-label="Adjacent cases"><a class="case-nav-link previous" href="../mopsus-2026-0014/"><span>Previous case</span><strong>DeepSeek + Hermes Agent Autonomous Exploitation Campaign</strong></a><a class="case-nav-link next" href="../mopsus-2025-0001/"><span>Next case</span><strong>GTG-1002 — Claude Code-Orchestrated Cyber Espionage Campaign</strong></a></nav>
+  </main>
+
+  <footer class="case-footer shell"><span>MOPSUS / MOPSUS-2026-0015</span><span>Security DB against AI-enabled threats</span></footer>
+</body>
+</html>
