@@ -16,6 +16,7 @@ const records = vm.runInNewContext(`(${extractLiteral("const RECORDS =", ";\n\n 
 const rules = vm.runInNewContext(`(${extractLiteral("const RULES_LIB =", ";\n\n      const state")})`);
 
 const categoryMeta = {
+  third_party_ai_service: { label: "Third-party AI service compromise", color: "#52d6a0" },
   ai_enabled_attack: { label: "AI-enabled attack", color: "#ff6b61" },
   ai_discovered_vulnerability: { label: "AI-assisted discovery", color: "#77a9ff" },
   ai_accelerated_exploitation: { label: "AI-accelerated exploitation", color: "#f2c14e" },
@@ -74,6 +75,10 @@ const stageProfiles = {
 };
 
 const reviewProfiles = {
+  third_party_ai_service: [
+    ["Inventory", "Review access granted to third-party applications."],
+    ["Contain", "Revoke unused grants and rotate credentials exposed to the affected identity."]
+  ],
   ai_discovered_vulnerability: [
     ["Inventory", "Identify affected component versions, deployment locations, and internet-facing exposure."],
     ["Validate", "Confirm the fixed build is actually running, including rebuilt images and long-lived workers."],
@@ -113,7 +118,11 @@ function keyFindings(record) {
 }
 
 function attackChain(record) {
-  const stages = (stageProfiles[record.category] || stageProfiles.ai_enabled_attack)(record);
+  const stages = record.reviewStatus === "reviewed" ? [
+    ["01", "Entry point", record.surface, record.rootCause],
+    ["02", "Role of AI", record.aiRole, record.quoteSource],
+    ["03", "Documented outcome", record.summary, "See the linked disclosures for scope and updates."]
+  ] : (stageProfiles[record.category] || stageProfiles.ai_enabled_attack)(record);
   return stages.map(([number, title, body, note]) => `<li>
     <span class="chain-number">${number}</span>
     <div><h3>${html(title)}</h3><p>${html(body)}</p><small>${html(note)}</small></div>
@@ -132,7 +141,7 @@ function limitationItems(record) {
       ? `The supplied record does not provide: ${missingDates.join(", ")}.`
       : "All four lifecycle date fields are populated in the supplied record.",
     `${record.sources.length} source${record.sources.length === 1 ? " is" : "s are"} linked; source count is not the same as independent corroboration.`,
-    `“${record.confidence}” is inherited from the prototype dataset and is not an independently calculated confidence score.`,
+    record.reviewStatus === "reviewed" ? "The AI-role classification reflects the cited primary reporting and its stated limits." : `“${record.confidence}” is inherited from the prototype dataset and is not an independently calculated confidence score.`,
     record.rules?.length
       ? `${record.rules.length} draft detection rule${record.rules.length === 1 ? " is" : "s are"} linked; production efficacy has not been validated on this page.`
       : "No detection rule is linked, so defensive coverage remains an explicit gap."

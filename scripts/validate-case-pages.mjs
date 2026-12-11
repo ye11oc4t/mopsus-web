@@ -6,7 +6,12 @@ const manifest = JSON.parse(fs.readFileSync(path.join(root, "cases", "manifest.j
 const errors = [];
 const titles = new Set();
 
-if (manifest.length !== 16) errors.push(`Expected 16 case pages, found ${manifest.length}`);
+const home = fs.readFileSync(path.join(root, "index.html"), "utf8").replaceAll("\r\n", "\n");
+const catalog = JSON.parse(home.split("const RECORDS = ")[1].split(";\n\n      const RULES_LIB")[0]);
+const manifestIds = new Set(manifest.map(entry => entry.id));
+if (manifest.length !== catalog.length || catalog.some(record => !manifestIds.has(record.id))) {
+  errors.push("Case pages differ from the published catalog");
+}
 
 for (const entry of manifest) {
   const file = path.join(root, "cases", entry.path, "index.html");
@@ -33,7 +38,7 @@ for (const entry of manifest) {
   titles.add(entry.title);
 }
 
-const home = fs.readFileSync(path.join(root, "index.html"), "utf8");
+
 if (!home.includes("static-case-routing")) errors.push("Home page is missing static case routing");
 
 if (errors.length) {

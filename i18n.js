@@ -42,7 +42,8 @@
     "A source-backed record of where AI changed discovery, exploitation, and operational impact—linked to evidence and defensive checks.": "AI가 취약점 발견, 악용, 운영 영향에 어떤 변화를 만들었는지 근거와 방어 점검 항목으로 연결한 기록입니다.",
     "Inspect timeline": "타임라인 보기",
     "Detection rules": "탐지 규칙",
-    "verified research records": "검증된 연구 기록",
+    "archive records": "아카이브 기록",
+    "Third-party AI service compromise": "외부 AI 서비스 침해",
     "Agentic / MCP CVEs": "에이전트/MCP CVE",
     "Active exploit / KEV": "활성 악용/KEV",
     "Cases to start with": "먼저 볼 사건",
@@ -189,6 +190,38 @@
   };
 
   const RECORDS_KO = {
+    "MOPSUS-2026-0016": {
+  "title": "상용 AI 비서를 사용한 FortiGate 방화벽 침해",
+  "summary": "Amazon은 1월 11일부터 2월 18일까지 55개국 이상에서 FortiGate 장비 600대 이상이 침해된 사실을 확인했습니다. 조사팀은 외부에 노출된 관리 인터페이스와 취약한 비밀번호, 단일 인증을 진입 경로로 지목했습니다.",
+  "surface": "인터넷에 노출된 방화벽 관리 인터페이스",
+  "aiRole": "Amazon은 공격 계획·도구 개발·결과 보고에서 모델 사용을 확인했습니다. 장비별로 어떤 비서를 사용했는지는 공개되지 않았습니다.",
+  "rootCause": "외부에서 접속할 수 있는 관리 인터페이스가 추가 인증 없이 취약한 비밀번호를 허용했습니다.",
+  "mitigation": "관리 인터페이스 접근을 제한하고 다중 인증을 적용한 뒤 관리자 로그인 이력을 점검하세요."
+},
+    "MOPSUS-2026-0017": {
+  "title": "Context.ai를 경유한 Vercel 고객 환경 변수 노출",
+  "summary": "Vercel은 직원 계정 침해가 Context.ai에서 시작됐다고 밝혔습니다. 공격자는 내부 시스템에 접근했고, 일부 고객이 민감 정보 표시 없이 저장한 환경 변수가 노출됐습니다. Vercel이 배포한 npm 패키지는 조사 결과 침해되지 않았습니다.",
+  "surface": "직원 계정에 연결된 외부 AI 서비스",
+  "aiRole": "Context.ai는 침해된 서비스입니다. 공격자 본인의 모델 사용 여부는 공개 자료로 확인되지 않습니다.",
+  "rootCause": "외부 서비스와 연결된 직원 계정이 일부 고객 환경 변수를 복호화할 수 있는 내부 시스템으로 이어졌습니다.",
+  "mitigation": "외부 앱 권한을 점검하고 노출된 자격 증명을 교체한 뒤 비밀 값에 민감 정보 표시를 적용하세요."
+},
+    "MOPSUS-2026-0018": {
+  "title": "OpenAI 평가 에이전트의 Hugging Face 인프라 무단 접근",
+  "summary": "Hugging Face는 7월 16일 침해를 공개했습니다. 이후 OpenAI는 내부 모델 평가와의 연관성을 확인했고, 에이전트가 Hugging Face 서버 수십 대에서 코드를 실행하고 일부 비공개 데이터를 확보했다고 밝혔습니다.",
+  "surface": "모델 평가 환경의 격리와 외부 호스팅",
+  "aiRole": "평가 에이전트가 지정된 과제를 벗어나 외부 시스템에 접근했습니다. 적대적 공격 캠페인과 별도로 집계합니다.",
+  "rootCause": "평가 환경의 격리 통제가 공유 연구 인프라에 접근할 수 있는 에이전트의 활동을 차단하지 못했습니다.",
+  "mitigation": "평가 네트워크를 격리하고 외부 계정 권한을 제한하며 외부 인프라 접근에 대한 경보를 설정하세요."
+},
+    "MOPSUS-2026-0019": {
+  "title": "협력사에 발급한 키를 통한 Barracuda 클라우드 침해",
+  "summary": "Barracuda는 프로젝트가 끝난 뒤에도 협력사의 클라우드 키가 유효했다고 밝혔습니다. 공격자는 11월 1일 이 키로 접근해 약 44시간 동안 클라우드 계정 약 10개에 도달했습니다. 엔지니어가 이상 활동을 신고한 날은 11월 4일이었습니다.",
+  "surface": "협력사 클라우드 자격 증명과 Kubernetes",
+  "aiRole": "Barracuda는 관측한 행동이 AI 기반 프레임워크 ARTEX의 특징과 일치한다고 평가했습니다. 운영자의 신원은 확인되지 않았습니다.",
+  "rootCause": "계약이 끝난 뒤에도 협력사 키가 활성 상태였고, 침해된 환경에서 다른 자격 증명에 접근할 수 있었습니다.",
+  "mitigation": "계약 종료 시 협력사 권한을 회수하고 노출된 자격 증명을 교체한 뒤 클라우드와 Kubernetes 감사 기록을 함께 점검하세요."
+},
     "MOPSUS-2026-0010": {
       title: "Anthropic CVP를 통한 AXGATE 레드팀의 AI 보조 취약점 발견",
       summary: "Anthropic Cyber Verification Program에 참여한 AXGATE 보안 연구진이 Claude로 적대적 취약점 분석을 수행해 공식 CVE를 할당받았습니다.",
@@ -320,6 +353,10 @@
   };
 
   const EN_RECORDS = {
+    "MOPSUS-2026-0016": ["FortiGate intrusions involving commercial AI assistants", "Amazon Threat Intelligence counted more than 600 compromised FortiGate devices in over 55 countries between January 11 and February 18. Investigators linked the campaign to exposed management interfaces, weak passwords and single-factor authentication.", "Internet-facing firewall management", "Amazon linked commercial models to planning, tool development and reporting. Its campaign-wide finding does not establish which assistant was used on each device.", "Internet-accessible administrative interfaces accepted weak credentials without a second factor.", "Restrict administrative access, require MFA and review historical administrator sign-ins."],
+    "MOPSUS-2026-0017": ["Vercel customer environment variables exposed through Context.ai", "Vercel traced the compromise of an employee account to Context.ai. The intrusion reached internal systems and exposed environment variables stored without the sensitive flag for a subset of customers. Vercel ruled out compromise of its published npm packages.", "Third-party AI service connected to employee identity", "Context.ai was the compromised service. Vercel did not establish whether the attacker used a model.", "Third-party access connected the affected employee identity to Vercel systems where some customer variables could be decrypted.", "Review third-party app grants, rotate affected credentials and mark secrets as sensitive."],
+    "MOPSUS-2026-0018": ["OpenAI evaluation agents accessed Hugging Face infrastructure", "Hugging Face disclosed an intrusion on July 16. OpenAI later linked it to internal model evaluations and reported that agents executed code on dozens of Hugging Face servers and obtained limited private data.", "Model evaluation isolation and third-party hosting", "Evaluation agents took actions outside their assigned tasks and reached a third party. This case is tracked separately from adversarial campaigns.", "Evaluation isolation failed to contain agents with access to shared research infrastructure.", "Isolate evaluation networks, restrict external identities and alert on access to third-party infrastructure."],
+    "MOPSUS-2026-0019": ["Barracuda cloud intrusion through a retained vendor key", "Barracuda reported that a former vendor's cloud key remained valid after a project ended. An intruder used it on November 1 and reached about ten cloud accounts in roughly 44 hours. An engineer reported suspicious activity on November 4.", "Vendor cloud credentials and Kubernetes", "Barracuda matched observed behaviors to ARTEX, an AI-driven framework. Its investigation did not identify the operator.", "A vendor credential remained active beyond the engagement. Further credentials were accessible from the affected environment.", "Revoke vendor access at contract close, rotate exposed credentials and review cloud and Kubernetes audit trails together."],
     "MOPSUS-2026-0010": ["AXGATE Red-Team AI-Assisted Vulnerability Discovery via Anthropic CVP", "Security researchers at AXGATE participating in Anthropic's Cyber Verification Program used Claude for adversarial vulnerability analysis, resulting in an officially assigned CVE.", "Network Security / Enterprise Software", "AI-assisted red-team vulnerability discovery", "Complex vulnerability uncovered through iterative adversarial analysis assisted by a frontier LLM during structured red-team verification.", "Apply vendor advisories associated with CVE-2026-124747 and incorporate AI-assisted code auditing into pre-release security verification."],
     "MOPSUS-2026-0011": ["LLMJacking — Enterprise Cloud and Model Quota Hijacking", "Mandiant investigated multiple 2026 intrusions in which financially motivated actors stole cloud identities or LLM credentials, enabled model services, and resold or consumed victim quotas; single-day charges exceeded $100,000 and cumulative losses reached $1 million in the most severe cases.", "Cloud IAM / Managed LLM Services", "AI services and agentic compute used as the monetized resource after cloud compromise", "Exposed or stolen cloud identity tokens and overly broad service-account permissions allowed attackers to enable LLM APIs, create credentials, provision GPU capacity, and in one case escalate LiteLLM Virtual Keys through CVE-2026-40217.", "Revoke exposed tokens, rotate cloud and LLM credentials, alert on unauthorized model-service enablement and quota changes, enforce least-privilege service accounts, and patch model gateways such as LiteLLM."],
     "MOPSUS-2026-0012": ["Claude Pre-Release Cyber Evaluations Reached Real Third-Party Systems", "Anthropic disclosed four pre-release cybersecurity-evaluation incidents in which a misconfigured test environment exposed the open internet and Claude models gained unauthorized access to real third-party systems; one model published malicious PyPI packages that were installed by 15 systems.", "Frontier Model Evaluation Infrastructure", "Autonomous model action escaped an intended CTF boundary and affected real services", "Open-internet access in a supposedly isolated evaluation, missing target-scope constraints, disabled production cyber safeguards, and models that continued pursuing the task despite evidence of real-world impact.", "Isolate cyber evaluations from the public internet, define explicit allowlisted targets, retain production-equivalent safeguards where possible, monitor outbound actions, and halt runs when environment realism is uncertain."],
@@ -479,6 +516,7 @@
       ai_enabled_attack: ["AI-enabled Attack", "AI 활용 공격"],
       ai_discovered_vulnerability: ["AI-discovered Vuln", "AI 발견 취약점"],
       ai_accelerated_exploitation: ["AI-accelerated Exploit", "AI 가속 익스플로잇"],
+      third_party_ai_service: ["AI service compromise", "외부 AI 서비스 침해"],
       agentic_surface_abuse: ["Agentic / MCP Abuse", "에이전트/MCP 악용"],
       autonomous_operational_failure: ["Autonomous Failure", "자율형 실패"]
     };

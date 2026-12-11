@@ -78,5 +78,25 @@
     "id": "MOPSUS-2026-0004",
     "path": "mopsus-2026-0004/",
     "title": "Go MCP SDK Default Localhost DNS Rebinding Bypass"
+  },
+  {
+    "id": "MOPSUS-2026-0016",
+    "path": "mopsus-2026-0016/",
+    "title": "FortiGate intrusions involving commercial AI assistants"
+  },
+  {
+    "id": "MOPSUS-2026-0017",
+    "path": "mopsus-2026-0017/",
+    "title": "Vercel customer environment variables exposed through Context.ai"
+  },
+  {
+    "id": "MOPSUS-2026-0018",
+    "path": "mopsus-2026-0018/",
+    "title": "OpenAI evaluation agents accessed Hugging Face infrastructure"
+  },
+  {
+    "id": "MOPSUS-2026-0019",
+    "path": "mopsus-2026-0019/",
+    "title": "Barracuda cloud intrusion through a retained vendor key"
   }
 ]

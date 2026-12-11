@@ -1,8 +1,8 @@
 {
   "database": {
     "repository": "ye11oc4t/mopsus",
-    "release": "v0.1.0",
-    "commit": "034f1a387e8f1d27a9c97708e52d1f81d18a2cab"
+    "release": "v0.2.0",
+    "commit": "effd8e749daafc0270f1fea85ab1e349460364fa"
   },
   "rules": {
     "repository": "ye11oc4t/mopsus-rules",

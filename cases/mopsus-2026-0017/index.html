@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Vercel traced the compromise of an employee account to Context.ai. The intrusion reached internal systems and exposed environment variables stored without the sensitive flag for a subset of customers. Vercel ruled out compromise of its published npm packages.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Vercel customer environment variables exposed through Context.ai — MOPSUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../case.css">
+  <script defer src="../case.js"></script>
+  <script defer src="../../i18n.js?v=20261204-3"></script>
+</head>
+<body style="--category:#52d6a0">
+  <a class="skip-link" href="#case-main">Skip to case</a>
+  <header class="case-header">
+    <a class="brand" href="../../"><i aria-hidden="true"></i>MOPSUS</a>
+    <nav aria-label="Case navigation"><a href="../../">All cases</a><a href="../../#timelineSection">Timeline</a><button id="themeToggle" type="button" aria-label="Toggle color theme">Theme</button></nav>
+  </header>
+
+  <main id="case-main">
+    <section class="case-hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="record-line"><time datetime="2026-04-19">April 19, 2026</time><span>MOPSUS-2026-0017</span><span style="color:var(--category)">Third-party AI service compromise</span></p>
+          <h1>Vercel customer environment variables exposed through Context.ai</h1>
+          <p class="summary">Vercel traced the compromise of an employee account to Context.ai. The intrusion reached internal systems and exposed environment variables stored without the sensitive flag for a subset of customers. Vercel ruled out compromise of its published npm packages.</p>
+          <div class="status-note"><strong>Prototype record</strong><span>Dates, quotations, attribution, and source quality require editorial verification before a public data release.</span></div>
+        </div>
+        <aside class="fact-sheet" aria-label="Case facts">
+          <div><span>AI role</span><strong>Context.ai was the compromised service. Vercel did not establish whether the attacker used a model.</strong></div>
+          <div><span>Affected surface</span><strong>Third-party AI service connected to employee identity</strong></div>
+          <div><span>Identifiers</span><strong>Not assigned</strong></div>
+          <div><span>Attribution</span><strong>confirmed</strong></div>
+          <div><span>Defensive coverage</span><strong>No linked rule</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="report-index" aria-label="On this page">
+      <div class="shell"><span>Report index</span><a href="#summary">Summary</a><a href="#attack-path">Path</a><a href="#timeline">Timeline</a><a href="#evidence">Evidence</a><a href="#defender">Defender view</a><a href="#detection">Detection</a><a href="#sources">Sources</a></div>
+    </nav>
+
+    <section class="case-section briefing-section" id="summary" aria-labelledby="briefing-title">
+      <div class="shell briefing-grid">
+        <div class="section-heading"><p>Executive briefing</p><h2 id="briefing-title">What defenders need to know</h2></div>
+        <div class="briefing-copy">
+          <p class="briefing-dek">Vercel traced the compromise of an employee account to Context.ai. The intrusion reached internal systems and exposed environment variables stored without the sensitive flag for a subset of customers. Vercel ruled out compromise of its published npm packages.</p>
+          <h3>Key findings</h3>
+          <ul class="key-findings"><li>Third-party AI service connected to employee identity is the affected surface; the tracked component scope is Context.ai, Google Workspace, Vercel.</li><li>Context.ai was the compromised service. Vercel did not establish whether the attacker used a model..</li><li>No exploitation or KEV date is recorded in the supplied case data.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section chain-section" id="attack-path" aria-labelledby="chain-title">
+      <div class="shell">
+        <div class="section-heading"><p>Attack / failure path</p><h2 id="chain-title">How the risk develops</h2></div>
+        <ol class="attack-chain"><li>
+    <span class="chain-number">01</span>
+    <div><h3>Entry point</h3><p>Third-party AI service connected to employee identity</p><small>Third-party access connected the affected employee identity to Vercel systems where some customer variables could be decrypted.</small></div>
+  </li><li>
+    <span class="chain-number">02</span>
+    <div><h3>Role of AI</h3><p>Context.ai was the compromised service. Vercel did not establish whether the attacker used a model.</p><small>Vercel Security Team, April 19, 2026 (updated October 16)</small></div>
+  </li><li>
+    <span class="chain-number">03</span>
+    <div><h3>Documented outcome</h3><p>Vercel traced the compromise of an employee account to Context.ai. The intrusion reached internal systems and exposed environment variables stored without the sensitive flag for a subset of customers. Vercel ruled out compromise of its published npm packages.</p><small>See the linked disclosures for scope and updates.</small></div>
+  </li></ol>
+        <p class="method-note"><strong>Analyst note</strong> This is a structured reconstruction from the supplied record, not a claim that every step was directly observed. Exact sequence and exploit preconditions remain bounded by the cited sources.</p>
+      </div>
+    </section>
+
+    <section class="case-section timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="shell">
+        <div class="section-heading"><p>Incident chain</p><h2 id="timeline-title">What happened, and when</h2></div>
+        <ol class="case-timeline"><li class="timeline-stage is-unknown">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Discovered</p>
+      <time>Not reported</time>
+    </li><li class="timeline-stage is-known">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Disclosed</p>
+      <time datetime="2026-04-19">April 19, 2026</time>
+    </li><li class="timeline-stage is-unknown">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Patched</p>
+      <time>Not reported</time>
+    </li><li class="timeline-stage is-unknown">
+      <span class="stage-node" aria-hidden="true"></span>
+      <p>Exploited / KEV</p>
+      <time>Not reported</time>
+    </li></ol>
+      </div>
+    </section>
+
+    <section class="case-section evidence-section" id="evidence" aria-labelledby="evidence-title">
+      <div class="shell evidence-grid">
+        <div class="section-heading sticky-heading"><p>AI attribution</p><h2 id="evidence-title">The evidence for AI’s role</h2></div>
+        <div class="evidence-copy">
+          <blockquote>“The incident originated with a compromise of Context.ai, a third-party AI tool used by a Vercel employee.”<cite>Vercel Security Team, April 19, 2026 (updated October 16)</cite></blockquote>
+          <div class="assessment-table-wrap"><table class="assessment-table"><caption>Evidence and confidence matrix</caption><tbody><tr><th scope="row">Classification</th><td>Third-party AI service compromise</td></tr><tr><th scope="row">AI role</th><td>Context.ai was the compromised service. Vercel did not establish whether the attacker used a model.</td></tr><tr><th scope="row">Attribution</th><td>confirmed — supplied dataset value</td></tr><tr><th scope="row">Source coverage</th><td>1 linked source</td></tr><tr><th scope="row">Exploitation / KEV</th><td>Not established in supplied data</td></tr><tr><th scope="row">Patch state</th><td>Patch date not reported</td></tr><tr><th scope="row">Detection coverage</th><td>Gap — no linked rule</td></tr></tbody></table></div>
+          <p class="quote-caveat">The quotation records the source’s wording. It does not by itself establish full causal attribution; use the linked source set for verification.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section technical-section" aria-labelledby="technical-title">
+      <div class="shell technical-grid">
+        <div class="section-heading"><p>Technical record</p><h2 id="technical-title">Cause, surface, and response</h2></div>
+        <article><span>Root cause</span><p>Third-party access connected the affected employee identity to Vercel systems where some customer variables could be decrypted.</p></article>
+        <article><span>Components</span><p>Context.ai, Google Workspace, Vercel</p></article>
+        <article class="wide"><span>Mitigation</span><p>Review third-party app grants, rotate affected credentials and mark secrets as sensitive.</p></article>
+      </div>
+    </section>
+
+    <section class="case-section defender-section" id="defender" aria-labelledby="defender-title">
+      <div class="shell defender-grid">
+        <div class="section-heading"><p>Defender analysis</p><h2 id="defender-title">What to verify in your environment</h2><p class="section-intro">These are review opportunities derived from the case category, not indicators observed in the cited incident.</p></div>
+        <ol class="review-list"><li><span>Inventory</span><p>Review access granted to third-party applications.</p></li><li><span>Contain</span><p>Revoke unused grants and rotate credentials exposed to the affected identity.</p></li></ol>
+      </div>
+      <div class="shell response-sequence">
+        <h3>Suggested response sequence</h3>
+        <div><span>Now</span><p>Review third-party app grants, rotate affected credentials and mark secrets as sensitive.</p></div>
+        <div><span>Validate</span><p>Confirm whether these components are present in the environment: Context.ai, Google Workspace, Vercel. Preserve evidence before changing affected systems.</p></div>
+        <div><span>Operationalize</span><p>Create a detection linked to MOPSUS-2026-0017 with positive and negative tests, then document the remaining telemetry gap.</p></div>
+      </div>
+    </section>
+
+    <section class="case-section rules-section" id="detection" aria-labelledby="rules-title">
+      <div class="shell">
+        <div class="section-heading"><p>Detection as code</p><h2 id="rules-title">Defensive coverage</h2></div>
+        <div class="rules-list"><div class="empty-rule"><strong>No detection rule is linked yet.</strong><p>This gap is visible by design. A future rule should reference MOPSUS-2026-0017 and include positive and negative tests.</p></div></div>
+      </div>
+    </section>
+
+    <section class="case-section limitations-section" aria-labelledby="limitations-title">
+      <div class="shell limitations-grid">
+        <div class="section-heading"><p>Analyst notes</p><h2 id="limitations-title">Known gaps and limits</h2></div>
+        <ul class="limitations-list"><li>The supplied record does not provide: discovered, patched, exploited.</li><li>1 source is linked; source count is not the same as independent corroboration.</li><li>The AI-role classification reflects the cited primary reporting and its stated limits.</li><li>No detection rule is linked, so defensive coverage remains an explicit gap.</li></ul>
+      </div>
+    </section>
+
+    <section class="case-section sources-section" id="sources" aria-labelledby="sources-title">
+      <div class="shell sources-grid">
+        <div class="section-heading"><p>Provenance</p><h2 id="sources-title">Sources</h2></div>
+        <ol class="source-list"><li><span>01</span><a href="https://vercel.com/kb/bulletin/vercel-april-2026-security-incident" target="_blank" rel="noreferrer">Vercel Security Team, April 19, 2026 (updated October 16)</a></li></ol>
+      </div>
+    </section>
+
+    <nav class="case-nav shell" aria-label="Adjacent cases"><a class="case-nav-link previous" href="../mopsus-2026-0016/"><span>Previous case</span><strong>FortiGate intrusions involving commercial AI assistants</strong></a><a class="case-nav-link next" href="../mopsus-2026-0018/"><span>Next case</span><strong>OpenAI evaluation agents accessed Hugging Face infrastructure</strong></a></nav>
+  </main>
+
+  <footer class="case-footer shell"><span>MOPSUS / MOPSUS-2026-0017</span><span>Security DB against AI-enabled threats</span></footer>
+</body>
+</html>
