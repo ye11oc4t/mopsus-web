@@ -16,6 +16,7 @@ const records = vm.runInNewContext(`(${extractLiteral("const RECORDS =", ";\n\n 
 const rules = vm.runInNewContext(`(${extractLiteral("const RULES_LIB =", ";\n\n      const state")})`);
 
 const categoryMeta = {
+  context_incident: { label: "Confirmed compromise · AI role unverified", color: "#94a3b8" },
   third_party_ai_service: { label: "Third-party AI service compromise", color: "#52d6a0" },
   ai_enabled_attack: { label: "AI-enabled attack", color: "#ff6b61" },
   ai_discovered_vulnerability: { label: "AI-assisted discovery", color: "#77a9ff" },
@@ -75,6 +76,10 @@ const stageProfiles = {
 };
 
 const reviewProfiles = {
+  context_incident: [
+    ["Contain", "Use the linked incident response or vendor guidance for the affected systems."],
+    ["Preserve evidence", "Preserve relevant sign-in, endpoint and application audit records."]
+  ],
   third_party_ai_service: [
     ["Inventory", "Review access granted to third-party applications."],
     ["Contain", "Revoke unused grants and rotate credentials exposed to the affected identity."]
@@ -119,7 +124,9 @@ function keyFindings(record) {
 
 function attackChain(record) {
   const stages = record.reviewStatus === "reviewed" ? [
-    ["01", "Entry point", record.surface, record.rootCause],
+    record.rootCause === record.surface
+      ? ["01", "Affected surface", record.surface, "See the cited reporting for the scope of the incident."]
+      : ["01", "Entry point", record.surface, record.rootCause],
     ["02", "Role of AI", record.aiRole, record.quoteSource],
     ["03", "Documented outcome", record.summary, "See the linked disclosures for scope and updates."]
   ] : (stageProfiles[record.category] || stageProfiles.ai_enabled_attack)(record);
@@ -216,7 +223,7 @@ function page(record, index) {
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../case.css">
   <script defer src="../case.js"></script>
-  <script defer src="../../i18n.js?v=20261204-3"></script>
+  <script defer src="../../i18n.js?v=20261214-1"></script>
 </head>
 <body style="--category:${meta.color}">
   <a class="skip-link" href="#case-main">Skip to case</a>
@@ -288,7 +295,7 @@ function page(record, index) {
     <section class="case-section technical-section" aria-labelledby="technical-title">
       <div class="shell technical-grid">
         <div class="section-heading"><p>Technical record</p><h2 id="technical-title">Cause, surface, and response</h2></div>
-        <article><span>Root cause</span><p>${html(record.rootCause)}</p></article>
+        <article><span>${record.rootCause === record.surface ? "Affected surface" : "Root cause"}</span><p>${html(record.rootCause)}</p></article>
         <article><span>Components</span><p>${html(components)}</p></article>
         <article class="wide"><span>Mitigation</span><p>${html(record.mitigation)}</p></article>
       </div>

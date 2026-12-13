@@ -74,7 +74,7 @@
       <!-- Right: Summary Metrics + Reset Button -->
       <div class="flex items-center gap-5 shrink-0">
         <span class="hidden md:inline mono-meta tabular text-[#94A3B8]">
-          20 INCIDENTS · 8 DOMAINS · 54 IMPACT PTS
+          33 INCIDENTS · 8 DOMAINS · 80 IMPACT PTS
         </span>
         <span class="hidden md:inline text-[#2A2F3A] font-mono text-[11px]">|</span>
         <a href="/#records" class="mono-meta hover:text-white">All cases</a>
@@ -285,6 +285,30 @@
     "impacts": []
   },
   {
+    "id": "MOPSUS-2026-0020",
+    "domain": "Network",
+    "month": "2026-12",
+    "title": "PLUME CASTLE intrusions across edge appliances and Windows servers",
+    "summary": "Mandiant investigated months-long intrusions affecting telecom, aerospace and other organizations in North America and Europe. It documented persistence on NetScaler appliances, access to internal Windows systems and intellectual-property theft from select targets. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0020/",
+    "impacts": [
+      {
+        "target": "Firmware",
+        "score": 3,
+        "rationale": "Investigators found persistence in appliance firmware."
+      },
+      {
+        "target": "Runtime",
+        "score": 3,
+        "rationale": "Investigators documented access to internal Windows systems."
+      }
+    ],
+    "ko": {
+      "title": "PLUME CASTLE의 경계 장비 및 Windows 서버 침해",
+      "summary": "Mandiant는 북미·유럽의 통신, 항공우주 등 여러 조직에서 수개월 지속된 침해를 조사했습니다. NetScaler 장비와 내부 Windows 시스템의 침해, 일부 조직의 지식재산 유출을 확인했습니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
+    }
+  },
+  {
     "id": "MOPSUS-2026-0011",
     "domain": "Cloud",
     "month": "2026-11",
@@ -334,6 +358,38 @@
     }
   },
   {
+    "id": "MOPSUS-2026-0022",
+    "domain": "Cloud",
+    "month": "2026-11",
+    "title": "COLD RELIC linked intrusions at two US organizations",
+    "summary": "Mandiant investigated a 2026 compromise at a US organization linked to information stolen from a different US organization in late 2025. Investigators traced the later operation to impersonation informed by stolen organizational data. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0022/",
+    "impacts": [],
+    "ko": {
+      "title": "COLD RELIC의 미국 두 조직 연쇄 침해",
+      "summary": "Mandiant는 2025년 말 한 미국 조직에서 유출된 정보가 2026년 다른 미국 조직의 침해에 활용된 정황을 확인했습니다. 공격자는 앞선 사건의 조직 정보를 바탕으로 관계자를 사칭했습니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0023",
+    "domain": "Firmware",
+    "month": "2026-11",
+    "title": "XCPE botnet implanted in Android set-top box firmware",
+    "summary": "Google and industry partners disrupted a botnet that enrolled more than 1.3 million set-top boxes. Google found the backdoor built into firmware across multiple models and brands, with affected devices used for services including ad fraud and residential proxy traffic. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0023/",
+    "impacts": [
+      {
+        "target": "Mobile",
+        "score": 3,
+        "rationale": "The compromised firmware was distributed with Android devices."
+      }
+    ],
+    "ko": {
+      "title": "Android 셋톱박스 펌웨어에 삽입된 XCPE 봇넷",
+      "summary": "Google과 협력사들은 셋톱박스 130만 대 이상이 편입된 봇넷을 차단했습니다. 여러 브랜드와 모델의 펌웨어에 백도어가 포함됐고, 감염 장치는 광고 사기와 주거용 프록시 등에 사용됐습니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
+    }
+  },
+  {
     "id": "MOPSUS-2026-0003",
     "domain": "Firmware",
     "month": "2026-10",
@@ -356,6 +412,63 @@
     "summary": "Researchers from Calif, Wiz, and OpenAI discovered two critical memory safety flaws in PHP 5.4–8.5 (CVSS 4.0: 9.2) using LLM-enabled analysis, allowing pre-auth RCE; added to CISA KEV on Oct 26.",
     "path": "/cases/mopsus-2026-0001/",
     "impacts": []
+  },
+  {
+    "id": "MOPSUS-2026-0021",
+    "domain": "Network",
+    "month": "2026-10",
+    "title": "ARMORY CASTLE intrusion from BeyondTrust to VMware vCenter",
+    "summary": "Mandiant traced an intrusion from BeyondTrust Remote Support into an internal vCenter server. Responders confirmed unauthorized administrator access and theft of directory data. The November report documents the later stage of the October disclosure. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0021/",
+    "impacts": [
+      {
+        "target": "Cloud",
+        "score": 3,
+        "rationale": "Initial appliance compromise led to unauthorized access in the virtualization environment."
+      }
+    ],
+    "ko": {
+      "title": "ARMORY CASTLE의 BeyondTrust 경유 vCenter 침해",
+      "summary": "Mandiant는 BeyondTrust Remote Support에서 내부 vCenter로 이어진 침해를 조사했습니다. 관리자 권한 탈취와 디렉터리 데이터 유출이 확인됐습니다. 11월 보고서는 10월 공개 건의 후속 단계를 다룹니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0024",
+    "domain": "Network",
+    "month": "2026-10",
+    "title": "ARTEX-assisted intrusion into a Weaver OA server",
+    "summary": "GTIG described an incident in which an operator supplied valid credentials to ARTEX. The agent accessed an internet-facing Weaver OA server and obtained partial command execution. GTIG observed the AI framework acting with credentials supplied by the operator. How those credentials were obtained was not disclosed.",
+    "path": "/cases/mopsus-2026-0024/",
+    "impacts": [
+      {
+        "target": "Runtime",
+        "score": 3,
+        "rationale": "Authenticated server access led to partial command execution."
+      }
+    ],
+    "ko": {
+      "title": "ARTEX를 이용한 Weaver OA 서버 침해",
+      "summary": "GTIG는 운영자가 ARTEX에 유효한 자격 증명을 제공한 사건을 공개했습니다. 에이전트는 외부에 노출된 Weaver OA 서버에 접근해 일부 명령을 실행했습니다. GTIG는 운영자가 제공한 계정으로 AI 프레임워크가 동작한 사실을 확인했습니다. 계정의 최초 획득 경위는 공개되지 않았습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0025",
+    "domain": "Supply Chain",
+    "month": "2026-10",
+    "title": "UNC7017 tampering with AOMEI and EaseUS update infrastructure",
+    "summary": "Mandiant documented repeated short-lived manipulation of AOMEI update infrastructure and identified downstream organizations across multiple countries. A November 30 update attributed corroborated compromise activity involving EaseUS Todo Backup to the same cluster. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0025/",
+    "impacts": [
+      {
+        "target": "Runtime",
+        "score": 3,
+        "rationale": "The affected update infrastructure delivered malware to customer endpoints."
+      }
+    ],
+    "ko": {
+      "title": "UNC7017의 AOMEI·EaseUS 업데이트 인프라 침해",
+      "summary": "Mandiant는 AOMEI 업데이트 인프라의 반복적인 변조를 확인하고 여러 국가의 영향받은 조직을 식별했습니다. 11월 30일 보고서 업데이트에서 같은 위협 집단에 귀속한 EaseUS Todo Backup 침해 활동도 공개했습니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
+    }
   },
   {
     "id": "MOPSUS-2026-0012",
@@ -443,6 +556,77 @@
     ]
   },
   {
+    "id": "MOPSUS-2026-0026",
+    "domain": "Network",
+    "month": "2026-09",
+    "title": "Citrix NetScaler ADC and Gateway intrusions",
+    "summary": "Mandiant identified in-the-wild exploitation of NetScaler appliances and recovered evidence of post-compromise activity. In one observed intrusion the actor used the compromised appliance to reach the internal network and harvest credentials. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0026/",
+    "impacts": [],
+    "ko": {
+      "title": "Citrix NetScaler ADC·Gateway 침해",
+      "summary": "Mandiant는 실제 환경에서 NetScaler 장비가 침해된 사실과 후속 활동의 증거를 확인했습니다. 관측된 사례 중 한 건에서 공격자는 침해 장비를 거쳐 내부 네트워크에 접근하고 자격 증명을 수집했습니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0027",
+    "domain": "Network",
+    "month": "2026-09",
+    "title": "ShinyHunters mass compromise of Oracle PeopleSoft servers",
+    "summary": "Mandiant documented a renewed PeopleSoft campaign that built on the June activity against educational institutions. Responders identified malicious server-side code deployed on dozens of systems across multiple sectors. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0027/",
+    "impacts": [
+      {
+        "target": "Runtime",
+        "score": 3,
+        "rationale": "Compromised application servers ran unauthorized server-side code."
+      }
+    ],
+    "ko": {
+      "title": "ShinyHunters의 Oracle PeopleSoft 서버 대규모 침해",
+      "summary": "Mandiant는 6월 교육기관 대상 공격에서 이어진 PeopleSoft 침해 캠페인을 조사했습니다. 여러 업종에서 서버 수십 대에 악성 코드가 배치된 사실을 확인했습니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0028",
+    "domain": "Runtime",
+    "month": "2026-09",
+    "title": "BREEZE COMET compromises targeting Brazilian payment systems",
+    "summary": "Mandiant investigated compromises affecting Brazilian financial services, retail and e-commerce organizations. Investigators documented access to payment environments and evidence of generative AI-assisted malware development. Mandiant reported evidence of model assistance in malware development. It did not establish an AI role in obtaining access or executing transfers.",
+    "path": "/cases/mopsus-2026-0028/",
+    "impacts": [],
+    "ko": {
+      "title": "BREEZE COMET의 브라질 결제 시스템 표적 침해",
+      "summary": "Mandiant는 브라질 금융·소매·전자상거래 기업의 침해를 조사했습니다. 결제 환경에 대한 접근과 생성형 AI가 악성코드 개발에 사용된 정황을 확인했습니다. Mandiant는 악성코드 개발 단계에서 AI 사용 정황을 보고했습니다. 최초 접근이나 자금 이체 단계의 AI 관여는 확인되지 않았습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0029",
+    "domain": "Supply Chain",
+    "month": "2026-08",
+    "title": "Corporate source code theft investigated with agentic review",
+    "summary": "Mandiant reported an incident response engagement involving stolen corporate source repositories. Investigators used an agentic review tool on the exposed code and reported finding more than 100 critical vulnerabilities in two days. The entry point and victim were undisclosed. Incident responders used AI to review stolen code. The source did not disclose attacker AI use.",
+    "path": "/cases/mopsus-2026-0029/",
+    "impacts": [],
+    "ko": {
+      "title": "기업 소스코드 유출 사고의 에이전트 기반 조사",
+      "summary": "Mandiant는 기업 소스 저장소가 유출된 침해를 조사했습니다. 대응팀은 에이전트 기반 도구로 노출 코드를 검토해 이틀 동안 심각한 취약점 100건 이상을 발견했다고 밝혔습니다. 피해 조직과 최초 진입점은 공개되지 않았습니다. 침해 대응팀이 유출된 코드를 검토하는 데 AI를 사용했습니다. 공격자의 AI 사용 여부는 공개되지 않았습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0030",
+    "domain": "Cloud",
+    "month": "2026-08",
+    "title": "UNC6671 help-desk impersonation and SaaS data theft",
+    "summary": "GTIG documented intrusions involving help-desk impersonation, stolen authentication sessions and data theft from enterprise SaaS. Its investigation linked activity under multiple extortion brands to UNC6671. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0030/",
+    "impacts": [],
+    "ko": {
+      "title": "UNC6671의 헬프데스크 사칭과 SaaS 데이터 탈취",
+      "summary": "GTIG는 헬프데스크 사칭, 인증 세션 탈취, 기업 SaaS 데이터 유출이 이어진 침해를 확인했습니다. 여러 협박 그룹 이름으로 나타난 활동을 UNC6671에 연결했습니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
+    }
+  },
+  {
     "id": "MOPSUS-2026-0014",
     "domain": "Runtime",
     "month": "2026-07",
@@ -474,6 +658,25 @@
     "ko": {
       "title": "OpenAI 평가 에이전트의 Hugging Face 인프라 무단 접근",
       "summary": "Hugging Face는 7월 16일 침해를 공개했습니다. 이후 OpenAI는 내부 모델 평가와의 연관성을 확인했고, 에이전트가 Hugging Face 서버 수십 대에서 코드를 실행하고 일부 비공개 데이터를 확보했다고 밝혔습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0031",
+    "domain": "Supply Chain",
+    "month": "2026-07",
+    "title": "TeamPCP compromises across open-source package ecosystems",
+    "summary": "GTIG documented a February–May campaign compromising packages across PyPI, npm and Docker Hub, with credential theft affecting downstream environments. Responders observed attempts to pivot from compromised AI software into broader networks. AI software was among the compromised dependencies. Attacker model use was not established.",
+    "path": "/cases/mopsus-2026-0031/",
+    "impacts": [
+      {
+        "target": "Agent",
+        "score": 2,
+        "rationale": "Affected packages included software used in AI environments."
+      }
+    ],
+    "ko": {
+      "title": "TeamPCP의 오픈소스 패키지 생태계 침해",
+      "summary": "GTIG는 2~5월 PyPI, npm, Docker Hub에 걸친 패키지 침해와 다운스트림 자격 증명 탈취를 확인했습니다. 침해된 AI 소프트웨어에서 다른 네트워크로 접근하려는 시도도 관측됐습니다. 침해된 의존성에 AI 소프트웨어가 포함됐습니다. 공격자가 모델을 사용했는지는 확인되지 않았습니다."
     }
   },
   {
@@ -558,6 +761,25 @@
     "ko": {
       "title": "Context.ai를 경유한 Vercel 고객 환경 변수 노출",
       "summary": "Vercel은 직원 계정 침해가 Context.ai에서 시작됐다고 밝혔습니다. 공격자는 내부 시스템에 접근했고, 일부 고객이 민감 정보 표시 없이 저장한 환경 변수가 노출됐습니다. Vercel이 배포한 npm 패키지는 조사 결과 침해되지 않았습니다."
+    }
+  },
+  {
+    "id": "MOPSUS-2026-0032",
+    "domain": "Supply Chain",
+    "month": "2026-03",
+    "title": "Axios npm package supply-chain compromise",
+    "summary": "The Axios maintainer disclosed that an attacker used their compromised account to publish two malicious npm releases. GTIG supported affected customers across 15 or more sectors and 13 countries. Attacker use of AI is unverified in the cited investigation.",
+    "path": "/cases/mopsus-2026-0032/",
+    "impacts": [
+      {
+        "target": "Runtime",
+        "score": 3,
+        "rationale": "Compromised npm releases affected downstream runtime environments."
+      }
+    ],
+    "ko": {
+      "title": "Axios npm 패키지 공급망 침해",
+      "summary": "Axios 유지보수자는 탈취된 계정으로 악성 npm 릴리스 두 개가 배포됐다고 밝혔습니다. GTIG는 최소 15개 업종과 13개 국가의 영향받은 고객을 지원했습니다. 인용된 조사에서 공격자의 AI 사용은 확인되지 않았습니다."
     }
   },
   {
@@ -749,7 +971,7 @@
         headerEl.textContent = `${mStr} × ${dStr.toUpperCase()}`;
         countBadgeEl.textContent = `${incidents.length} INCIDENT${incidents.length === 1 ? '' : 'S'}`;
         if (appState.mIdx === DEFAULT_M_IDX && appState.dIdx === DEFAULT_D_IDX) {
-          narrEl.textContent = 'Two prototype records link Autonomous Ops to Cloud (4 pts), Agent (3 pts), and Network (2 pts).';
+          narrEl.textContent = 'The selected cell shows records by disclosure month and affected domain.';
         } else {
           narrEl.textContent = incidents.length > 0
             ? `${incidents.length} primary incident${incidents.length > 1 ? 's' : ''} originated in ${dStr} during ${mStr}, propagating across ${impacts.length} external domain${impacts.length === 1 ? '' : 's'}.`
@@ -894,7 +1116,7 @@
     const langButton = document.getElementById('impactLanguage');
     langButton.textContent = korean ? 'EN' : 'KO';
     langButton.onclick = () => { localStorage.setItem('mopsus_lang', korean ? 'en' : 'ko'); location.reload(); };
-    const labels = {'All cases':'전체 사건','IMPACT NETWORK':'영향 관계망','3D ISOMETRIC MATRIX':'3D 사건 격자','TEMPORAL CADENCE':'월별 추이','SPECIMEN INSPECTOR':'사건 상세','CROSS-DOMAIN IMPACT':'분야 간 영향','RESET VIEW':'시점 복원','RESET':'초기화','CLEAR':'해제','EVIDENCE SPECIMENS':'근거 사건','Open case report ↗':'사건 보고서 열기 ↗','No cross-domain impact recorded.':'기록된 교차 영향 없음','No evidence specimens available.':'근거 사건 없음','20 INCIDENTS · 8 DOMAINS · 54 IMPACT PTS':'사건 20건 · 8개 분야 · 영향 54점','14 MO × 8 DOMAINS':'14개월 × 8개 분야','INCIDENT ARCHIVE · 2025.11 – 2026.12':'사건 아카이브 · 2025.11 – 2026.12'};
+    const labels = {'All cases':'전체 사건','IMPACT NETWORK':'영향 관계망','3D ISOMETRIC MATRIX':'3D 사건 격자','TEMPORAL CADENCE':'월별 추이','SPECIMEN INSPECTOR':'사건 상세','CROSS-DOMAIN IMPACT':'분야 간 영향','RESET VIEW':'시점 복원','RESET':'초기화','CLEAR':'해제','EVIDENCE SPECIMENS':'근거 사건','Open case report ↗':'사건 보고서 열기 ↗','No cross-domain impact recorded.':'기록된 교차 영향 없음','No evidence specimens available.':'근거 사건 없음','33 INCIDENTS · 8 DOMAINS · 80 IMPACT PTS':'사건 33건 · 8개 분야 · 영향 80점','14 MO × 8 DOMAINS':'14개월 × 8개 분야','INCIDENT ARCHIVE · 2025.11 – 2026.12':'사건 아카이브 · 2025.11 – 2026.12'};
     function translateLabels(element) {
       if (!korean) return;
       const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
