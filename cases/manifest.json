@@ -98,5 +98,70 @@
     "id": "MOPSUS-2026-0019",
     "path": "mopsus-2026-0019/",
     "title": "Barracuda cloud intrusion through a retained vendor key"
+  },
+  {
+    "id": "MOPSUS-2026-0020",
+    "path": "mopsus-2026-0020/",
+    "title": "PLUME CASTLE intrusions across edge appliances and Windows servers"
+  },
+  {
+    "id": "MOPSUS-2026-0021",
+    "path": "mopsus-2026-0021/",
+    "title": "ARMORY CASTLE intrusion from BeyondTrust to VMware vCenter"
+  },
+  {
+    "id": "MOPSUS-2026-0022",
+    "path": "mopsus-2026-0022/",
+    "title": "COLD RELIC linked intrusions at two US organizations"
+  },
+  {
+    "id": "MOPSUS-2026-0023",
+    "path": "mopsus-2026-0023/",
+    "title": "XCPE botnet implanted in Android set-top box firmware"
+  },
+  {
+    "id": "MOPSUS-2026-0024",
+    "path": "mopsus-2026-0024/",
+    "title": "ARTEX-assisted intrusion into a Weaver OA server"
+  },
+  {
+    "id": "MOPSUS-2026-0025",
+    "path": "mopsus-2026-0025/",
+    "title": "UNC7017 tampering with AOMEI and EaseUS update infrastructure"
+  },
+  {
+    "id": "MOPSUS-2026-0026",
+    "path": "mopsus-2026-0026/",
+    "title": "Citrix NetScaler ADC and Gateway intrusions"
+  },
+  {
+    "id": "MOPSUS-2026-0027",
+    "path": "mopsus-2026-0027/",
+    "title": "ShinyHunters mass compromise of Oracle PeopleSoft servers"
+  },
+  {
+    "id": "MOPSUS-2026-0028",
+    "path": "mopsus-2026-0028/",
+    "title": "BREEZE COMET compromises targeting Brazilian payment systems"
+  },
+  {
+    "id": "MOPSUS-2026-0029",
+    "path": "mopsus-2026-0029/",
+    "title": "Corporate source code theft investigated with agentic review"
+  },
+  {
+    "id": "MOPSUS-2026-0030",
+    "path": "mopsus-2026-0030/",
+    "title": "UNC6671 help-desk impersonation and SaaS data theft"
+  },
+  {
+    "id": "MOPSUS-2026-0031",
+    "path": "mopsus-2026-0031/",
+    "title": "TeamPCP compromises across open-source package ecosystems"
+  },
+  {
+    "id": "MOPSUS-2026-0032",
+    "path": "mopsus-2026-0032/",
+    "title": "Axios npm package supply-chain compromise"
   }
 ]

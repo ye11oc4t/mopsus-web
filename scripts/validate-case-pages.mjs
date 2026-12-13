@@ -13,6 +13,14 @@ if (manifest.length !== catalog.length || catalog.some(record => !manifestIds.ha
   errors.push("Case pages differ from the published catalog");
 }
 
+const archive = fs.readFileSync(path.join(root, "impact", "archive", "index.html"), "utf8").replaceAll("\r\n", "\n");
+const mapRecords = JSON.parse(archive.match(/const INCIDENTS = (\[[\s\S]*?\n\]);/)[1]);
+const mapPaths = new Map(mapRecords.map(record => [record.id, record.path]));
+if (mapRecords.length !== manifest.length || mapPaths.size !== manifest.length ||
+    manifest.some(entry => mapPaths.get(entry.id) !== `/cases/${entry.path}`)) {
+  errors.push("Archive impact map differs from the published case pages");
+}
+
 for (const entry of manifest) {
   const file = path.join(root, "cases", entry.path, "index.html");
   if (!fs.existsSync(file)) {
