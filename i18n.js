@@ -7,7 +7,6 @@
   let applying = false;
 
   const TEXT_KO = {
-    "Affected surface": "침해가 확인된 영역",
     "See the cited reporting for the scope of the incident.": "사고의 세부 범위는 인용한 원문에서 확인할 수 있습니다.",
     "AI Attribution Policy": "AI 관여 판정 기준",
     "Context case": "비교 사례",
